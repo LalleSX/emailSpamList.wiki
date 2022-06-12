@@ -1,4 +1,4 @@
-#Fix the error of rhythmbox not loading your music!
+# Fix the error of rhythmbox not loading your music!
 
 'Distro is Kubuntu/Ubuntu'
 
@@ -7,7 +7,7 @@ quick fix:
 `sudo apt install gstreamer1.0-libav`
 
 
-###Explained:
+### Explained:
 
 The Error was that the gstreamer plugin was not installed
 
